@@ -1,0 +1,12 @@
+[
+    {
+        "key": "f6",
+        "command": "workbench.action.tasks.runTask",
+        "args": "测试 (自动判断)"
+    },
+    {
+        "key": "f9",
+        "command": "workbench.action.tasks.runTask",
+        "args": "提交 (自动判断)"
+    }
+]
