@@ -61,7 +61,9 @@
     "syncSettings.confirmSync": false,
     "syncSettings.showFinishAlert": false,
     "syncSettings.ignoredExtensions": [
-        "zokugun.sync-settings"
+        "zokugun.sync-settings",
+        "openai.chatgpt",
+        "openai.codex-audio",
     ],
     "makefile.configureOnOpen": true,
     "editor.scrollbar.verticalScrollbarSize": 6,

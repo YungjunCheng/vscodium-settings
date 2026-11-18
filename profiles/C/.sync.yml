@@ -1,2 +1,4 @@
 ignoredExtensions:
   - zokugun.sync-settings
+  - openai.chatgpt
+  - openai.codex-audio
