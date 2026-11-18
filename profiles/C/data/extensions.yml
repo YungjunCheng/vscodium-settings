@@ -1,8 +1,6 @@
 disabled:
   - id: aaron-bond.better-comments
     uuid: 00000000-0000-0000-0000-000000000000
-  - id: asvetliakov.vscode-neovim
-    uuid: caf8995c-5426-4bf7-9d01-f7968ebd49bb
   - id: charliermarsh.ruff
     uuid: 00000000-0000-0000-0000-000000000000
   - id: detachhead.basedpyright
@@ -16,6 +14,8 @@ disabled:
   - id: usernamehw.errorlens
     uuid: 00000000-0000-0000-0000-000000000000
 enabled:
+  - id: asvetliakov.vscode-neovim
+    uuid: caf8995c-5426-4bf7-9d01-f7968ebd49bb
   - id: EditorConfig.EditorConfig
     uuid: f60a60a6-95ba-42d4-b41c-3d24c1b89588
   - id: jdinhlife.gruvbox
@@ -26,6 +26,10 @@ enabled:
     uuid: e09cf600-90a1-414e-92a0-031f1a5391c6
   - id: navernoedenis.gruvbox-material-icons
     uuid: bfcda8d9-f8da-40e4-854f-250c363fcb3d
+  - id: openai.chatgpt
+    uuid: 90b52117-6fd1-4f1c-9e14-256bd6e21d79
+  - id: openai.codex-audio
+    uuid: 18718b97-710a-4181-89ca-8273a1597d9b
   - id: PKief.material-icon-theme
     uuid: 5db78037-f674-459f-a236-db622c427c5b
   - id: webfreak.debug
