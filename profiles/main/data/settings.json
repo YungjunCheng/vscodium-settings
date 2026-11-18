@@ -57,5 +57,10 @@
     "zenMode.showTabs": "none",
     "workbench.editor.showTabs": "none",
     "chat.commandCenter.enabled": false,
-    "workbench.editor.enablePreview": false
+    "workbench.editor.enablePreview": false,
+    "syncSettings.confirmSync": false,
+    "syncSettings.showFinishAlert": false,
+    "syncSettings.ignoredExtensions": [
+        "zokugun.sync-settings"
+    ]
 }
